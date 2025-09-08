@@ -2,6 +2,8 @@ git clone https://github.com/cjits25/bank.git
 cd bank
 git checkout master
 git pull origin master
+or
+git pull origin master --allow-unrelated-histories
 
 git merge vendor
 If there are conflicts, Git will ask you to resolve conflicts in the files.
