@@ -1,18 +1,13 @@
 <?php
-// Database configuration
-define('DB_HOST', 'localhost');
-define('DB_USER', 'root');
-define('DB_PASS', '');
-define('DB_NAME', 'bank_management_system');
+$host = "db";  // service name from docker-compose.yml (NOT localhost)
+$user = "root";
+$password = "";  // empty password
+$dbname = "bank_management_system";
 
-// Create connection
-$conn = new mysqli(DB_HOST, DB_USER, DB_PASS, DB_NAME);
+$conn = new mysqli($host, $user, $password, $dbname);
 
-// Check connection
 if ($conn->connect_error) {
     die("Connection failed: " . $conn->connect_error);
 }
-
-// Start session
 session_start();
 ?>
